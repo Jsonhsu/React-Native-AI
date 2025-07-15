@@ -1,9 +1,9 @@
 {
+  "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
       "@react-native-ai/apple": ["../../packages/apple-llm/src"]
     }
   },
-  "extends": "expo/tsconfig.base"
 }
